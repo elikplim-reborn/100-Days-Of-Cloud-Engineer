@@ -1,1 +1,17 @@
+**(Launch EC2 Instance)**
 
+**Tasks Completed**
+- Initiated the EC2 instance creation wizard in the AWS Management Console 
+- Selected an appropriate instance type for compute requirements 
+- Attached the default VPC network and default security group to the instance
+
+ *Key Learnings*
+- Learned the fundamental process of provisioning virtual servers in the cloud.
+- Understood the implications of using default networking and security configurations versus custom setups.
+
+  *Challenges And Resolutions*
+- Issue: Deciding on configuration defaults versus custom parameters during quick deployment
+- Resolution:Proceeded with default settings for rapid provisioning while noting the need for custom security groups in production environments
+
+**Resources And References**
+- AWS Documentation: Getting started with Amazon EC2 Linux instances.
