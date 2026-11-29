@@ -1,0 +1,13 @@
+**CREATE gp3**
+
+*Tasks Completed*
+- Navigated to the EC2 Dashboard to manage storage.
+- Accessed the Volumes section to provision new block storage.
+- Configured volume parameters, selecting the gp3 storage type.
+
+ *Key Learnings*
+- Understood the performance benefits and cost-efficiency of gp3 volumes compared to older generations.
+- Learned how to specify IOPS and throughput independently of storage capacity.
+
+ *Challenges And Resolutions*
+ None
