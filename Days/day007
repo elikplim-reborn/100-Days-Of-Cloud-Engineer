@@ -1,17 +1,17 @@
-**()**
+**(CHANGE EC2 INSTANCE TYPE)**
 
 **Tasks Completed**
--  
--  
-- 
+- Stopped the running EC2 instance to allow configuration changes 
+- Modified the instance settings to select a new, higher-capacity instance type. 
+- Modified the instance settings to select a new, higher-capacity instance type.
 
  *Key Learnings*
-- 
-- 
+- Learned that instance types can only be resized while the virtual machine is in a stopped state.
+- Understood the concept of vertical scaling to enhance computational capacity and processing efficiency.
 
   *Challenges And Resolutions*
-- Issue:
-- Resolution:
+- Issue: Needed to boost performance without deploying a new server or altering network architecture. 
+- Resolution: Performed an in-place instance type upgrade, successfully increasing CPU and memory allocation to handle higher workloads.
 
 **Resources And References**
-- AWS Documentation: Control traffic to resources using security groups.
+- AWS Documentation: Changing the instance type for your Amazon EC2 instance.
