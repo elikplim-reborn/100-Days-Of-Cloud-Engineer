@@ -1,16 +1,16 @@
-**()**
+**(AWS Stop Protection Configuration)**
 
 **Tasks Completed**
--  
--  
-- 
+- Selected the target EC2 instance from the console.
+- Located the instance settings menu to find termination and stop protection options.
+- Enabled stop protection to prevent accidental shutdowns.  
 
  *Key Learnings*
-- 
-- 
+- Understood the function of stop protection in safeguarding critical workloads from unintended state changes.
+- Learned that this feature adds a layer of administrative security against user error.
 
   *Challenges And Resolutions*
-- Issue:
-- Resolution:
+- Issue: Mitigating the risk of accidental instance termination or stopping by unauthorized personnel.
+- Resolution: Successfully configured stop protection parameters, ensuring the instance state remains secure during routine operations.
 
 **Resources And References**
