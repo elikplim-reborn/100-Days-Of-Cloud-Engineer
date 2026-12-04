@@ -1,16 +1,18 @@
-**()**
+**(Attach Elastic IP To Ec2 Instance)**
 
 **Tasks Completed**
--  
--  
-- 
+- Selected the target EC2 instance from the management console  
+- Accessed the instance settings menu to locate termination protection options 
+- Enabled termination protection to safeguard against accidental deletion
 
  *Key Learnings*
-- 
-- 
+- Understood the critical role of termination protection in preventing the permanent loss of cloud resources.
+- Recognized this feature as an essential safeguard for production environments. 
+
 
   *Challenges And Resolutions*
-- Issue:
-- Resolution:
+- Issue: Mitigating the risk of accidental instance termination by administrators
+- Resolution: Successfully activated termination protection, ensuring the instance state remains immutable until explicitly disabled.
 
 **Resources And References**
+AWS Documentation: Associate an Elastic IP address with an instance or network interface.
