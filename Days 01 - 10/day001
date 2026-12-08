@@ -1,1 +1,32 @@
+Creating a Key Pair
 
+**What I Understood**
+
+A key pair is made of a public key and a private key.
+It provides the login needed to gain access to an Elastic Compute Cloud instance.
+An Elastic Compute Cloud instance is a virtual server on Amazon Web Services.
+Amazon Web Services holds the public key.
+I download and keep the private key.
+
+*Why It Matters*
+
+I needed it to gain access to my instance.
+It is a security feature in cloud engineering.
+Only the person holding the private key can connect to the instance.
+How I Did It
+In the console, I looked at the left side.
+I opened the EC2 section.
+I clicked Key Pairs under the options.
+I created a key pair.
+I chose the PEM file format.
+I chose the RSA key type.
+I downloaded the private key file.
+
+*Challenges*
+
+I did not face any challenges on this day.
+
+Key Takeaway
+
+A key pair secures access to an instance.
+Amazon Web Services keeps the public key, and I must keep the downloaded private key safe.
