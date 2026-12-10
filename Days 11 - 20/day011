@@ -1,1 +1,13 @@
+Attach an Elastic Network Interface (ENI)
 
+**What I did**
+ Attached an ENI to an EC2 instance.
+
+**What I learned**
+
+- An ENI is a virtual network card
+- It holds a private IP, a MAC address, security groups and optionally an Elastic IP.
+- It is created inside a subnet of the VPC, then attached to an instance so the instance can use it.
+- It must be in the same AZ as the instance, because its subnet belongs to one AZ.
+- That also means ENI failover only works within an AZ.
+- Security groups attach to the ENI, so each interface can have its own rules.
