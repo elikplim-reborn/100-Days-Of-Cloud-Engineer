@@ -1,0 +1,12 @@
+ Attach a volume to an EC2 instance
+
+**What I did** 
+  Attached an EBS volume to an EC2 instance.
+
+**What I learned**
+   
+- An EBS volume is network-attached storage that physically lives in one AZ, so it attaches only to instances in that AZ, one at a time.
+- To move data to another AZ take a snapshot, then create a new volume from it in the target AZ.
+- Volumes attached after launch survive instance termination by default, unlike the root volume.
+  
+**Security** Encrypt volumes, snapshot them, and control who can attach, detach or delete them with IAM.
