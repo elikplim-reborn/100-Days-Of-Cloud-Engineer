@@ -1,0 +1,11 @@
+Enable stop protection
+
+**What I did** 
+  Enabled stop protection on an EC2 instance.
+
+**What I learned**
+- Stop protection blocks stop requests from the console, CLI and API.
+- It guards **availability** against accidental stops, such as a wrong click on a production server.
+- It is a safety net, not access control.
+  
+**Security:** Use least privilege so only a small admin role can change the setting. 
