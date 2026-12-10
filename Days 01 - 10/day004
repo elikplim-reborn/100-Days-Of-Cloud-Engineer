@@ -1,0 +1,13 @@
+ Enable versioning for an S3 bucket
+
+**What I did:** 
+   Turned on versioning for an S3 bucket.
+
+**What I learned:**
+- Versioning keeps every version of an object.
+- Deleting an object without a version ID does not erase it.
+- S3 adds a delete marker as the current version and keeps all older versions, so the object can be restored.
+- Permanent deletion requires deleting a specific version ID.
+   
+- **Security:**
+   versioning protects against accidental deletes, overwrites and ransomware.
