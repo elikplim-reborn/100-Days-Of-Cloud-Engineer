@@ -9,4 +9,4 @@ Create a security group
 - It is stateful reply traffic is allowed automatically.
 - It's  allow-only there are no deny rules, and inbound traffic is blocked until  openned.
   
-- **Security** open only the ports I need, and only from trusted sources. For SSH, allow my own IP, never `0.0.0.0/0`.
+**Security** open only the ports I need, and only from trusted sources. For SSH, allow my own IP, never `0.0.0.0/0`.
