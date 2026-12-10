@@ -1,0 +1,11 @@
+Enable termination protection
+
+**What I did** 
+  Enabled termination protection on an EC2 instance.
+
+**What I learned**
+  
+- Termination protection blocks terminate requests from the console, CLI and API.
+- Terminating permanently deletes the instance, and its root volume by default. Stopping only powers it off.
+- Stop and termination protection are separate settings so each action can be controlled on its own.
+- Protection prevents one kind of mistake.
