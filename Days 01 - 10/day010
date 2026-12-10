@@ -1,0 +1,14 @@
+ Attach an Elastic IP
+
+**What I did**
+  Allocated an Elastic IP and attached it to an EC2 instance.
+
+**What I learned**
+   
+- An auto-assigned public IP returns to AWS's pool when the instance stops, so the instance gets a different one on start. DNS records then point to a stale address.
+- An Elastic IP stays the same. It can also be **re-associated to another instance**, which gives fast failover with no DNS change.
+- It moves traffic, not data. A replacement instance still needs its own data from a snapshot, an AMI or an attached volume.
+  
+**Cost** AWS charges hourly for public IPv4 addresses, so I release any I no longer need.
+  
+**Security** Elastic IP is not protection. The security group still decides who can connect.
