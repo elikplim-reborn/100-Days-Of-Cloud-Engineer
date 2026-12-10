@@ -1,0 +1,10 @@
+ Create a GP3 volume
+
+**What I did:** 
+  Created a GP3 EBS volume.
+
+**What I learned:**
+- EBS is block storage for EC2. GP3 lets me provision IOPS and throughput independently of size.
+- With GP2, performance scales with size at 3 IOPS per GB.
+- A small database that needs fast disk would force me to buy space I do not need.
+- GP3 is also cheaper per GB than GP2, so it is the better default for most workloads.
