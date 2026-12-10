@@ -1,0 +1,15 @@
+Create an AMI from an EC2 instance
+
+**What I did**
+  Created an AMI from a running EC2 instance.
+
+**What I learned**
+  
+- An AMI is a read-only blueprint for launching instances: OS, software, configuration and snapshots of the volumes.
+- It is not a running server, and each instance launched from it gets its own independent copy.
+- It is regional not AZ-bound, because it is metadata plus snapshots, and snapshots are stored regionally.
+- To use an AMI in another region I **copy** it. The copy gets a **new AMI ID**. The destination region also needs its own key pair, security group and VPC/subnet.
+
+   Why build one: identical servers in minutes, no configuration drift. 
+    
+  **Security:** never make an AMI public from a server holding keys, credentials, shell history or customer data. Clean the server first, share only with specific account IDs, and block public AMI sharing at the account level.
