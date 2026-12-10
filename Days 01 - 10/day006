@@ -7,4 +7,4 @@ Launch an EC2 instance
 - An instance is built from five main choices: an **AMI** (the OS template), an **instance type** (vCPU and memory), a **key pair**, a **security group** and **storage**.
 - The instance type sets compute, memory and network capacity. Too small starves the application and too large wastes money.
   
-- **Security:** start from a trusted AMI and keep security group rules tight from the very first launch.
+**Security:** start from a trusted AMI and keep security group rules tight from the very first launch.
