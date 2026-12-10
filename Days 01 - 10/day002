@@ -3,9 +3,10 @@ Create a security group
 **What I did** 
   Created a security group to control traffic to an instance.
 
-**What I learned:**
+**What I learned**
+
 - A security group is a virtual firewall attached to an instance through its network interface.
 - It is stateful reply traffic is allowed automatically.
 - It's  allow-only there are no deny rules, and inbound traffic is blocked until  openned.
   
-- **Security:** open only the ports I need, and only from trusted sources. For SSH, allow my own IP, never `0.0.0.0/0`.
+- **Security** open only the ports I need, and only from trusted sources. For SSH, allow my own IP, never `0.0.0.0/0`.
