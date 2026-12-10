@@ -9,5 +9,5 @@ Create a subnet
 - A subnet is public only when its route table sends internet traffic to an internet gateway.
 - A security group does not make a subnet public.
   
-- **Security**
+**Security**
    Internet-facing servers belong in public subnets and databases in private subnets. A private subnet adds a second layer of protection even when the security group is already strict.
