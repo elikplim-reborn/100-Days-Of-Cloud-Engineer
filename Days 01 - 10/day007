@@ -1,9 +1,10 @@
 Change the EC2 instance type
 
-**What I did:** 
+**What I did** 
   Stopped an instance, changed its type, and started it again.
 
-**What I learned:**
+**What I learned**
+
 - An instance type is tied to the **host hardware**, so the instance must be stopped.
 - AWS then places it on a host that supports the new type.
 - Changing the type changes **vCPU, RAM and network performance**. It does not change storage, which is a separate EBS volume.
