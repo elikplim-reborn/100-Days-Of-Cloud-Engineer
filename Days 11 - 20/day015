@@ -1,0 +1,12 @@
+Create a volume snapshot
+
+**What I did**
+  Created a snapshot of an EBS volume.
+
+**What I learned**
+- A snapshot is a point-in-time backup of one EBS volume. To capture a whole instance setup, I use an AMI, which includes snapshots of its volumes.
+- Snapshots are incremental, the first copy is full, and later ones store only changed blocks, so I pay for changes rather than a full copy each time.
+- Snapshots are stored regionally, outside any single AZ. If an AZ fails, I can create a new volume from the snapshot in a healthy AZ and attach it to a new instance..
+
+- **Security**
+  Encrypted volumes produce encrypted snapshots. Share snapshots only with specific account IDs, never publicly, because a public snapshot exposes the disk contents.
