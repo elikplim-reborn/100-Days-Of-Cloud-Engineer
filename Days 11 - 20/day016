@@ -1,0 +1,16 @@
+Create an IAM user
+
+**What I did**
+  Created an IAM user in my AWS account.
+
+**What I learned**
+  
+- An IAM user is an (identity for one person or application), with its own credentials. A console password and/or access keys for the CLI.
+- A new user starts with no permissions.
+- IAM denies everything by default, so access is granted deliberately, which is least privilege in practice.
+- I work as an IAM user and not as the root user. 
+- Root has unrestricted access to the whole account, so a leak would be a full compromise.
+- Separate users also give accountability, because CloudTrail records who did what, and each user can be revoked on its own.
+- Access keys are long-lived credentials, so a leaked key is a real risk.
+- **Security**
+  Enable MFA on users, and never create access keys for the root user.
