@@ -1,0 +1,13 @@
+Create a read-only IAM policy for EC2 console access
+
+**What I did**
+ Created a read-only IAM policy for viewing EC2 in the console.
+
+**What I learned**
+- A policy is a JSON document with an **Effect** (Allow or Deny), **Actions** (what) and **Resources** (on what). The **who** is decided by where I attach it, such as a group.
+- Read-only EC2 access. Users can **view** instances, volumes, IPs and similar details, but cannot launch, stop, modify or terminate anything, because those actions are never allowed.
+- Everything is denied by default, an Allow opens access, and an explicit Deny always wins over any Allow.
+- IAM controls access to AWS APIs and the console. which depend on the key pair and security group.
+
+- **Security**
+  Auditors, support staff and new team members can see the infrastructure without being able to change it.
