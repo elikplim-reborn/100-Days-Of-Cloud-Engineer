@@ -1,0 +1,13 @@
+ Create an IAM group
+
+**What I did**
+   Created an IAM group and added a user to it.
+
+**What I learned**
+   
+- A group is a (collection of users) Policies attached to the group apply to every member.
+- A group is not an identity. It cannot log in, and groups cannot be nested.
+- A user can belong to several groups, and their permissions combine.
+- Permissions can be attached directly to a user, but attaching them to groups is the better practice.
+  It is easier to manage and audit, and harder to get wrong.
+- When someone changes teams, for example from dev to production, I change their group membership (remove from the dev group, add to the production group) and leave the policies alone.
