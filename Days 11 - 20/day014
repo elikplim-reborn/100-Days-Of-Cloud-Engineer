@@ -1,0 +1,16 @@
+Terminate an EC2 instance
+
+**What I did** 
+  Terminated an EC2 instance. Because termination protection was enabled on it from Day 9, I had to disable that protection first.
+
+**What I learned**
+    
+- Terminating *permanently deletes* the instance. Unlike stop, it cannot be restarted, and its instance ID is retired.
+- Whether a volume is deleted depends on its `DeleteOnTermination` flag. It is **on** for the root volume by default and **off** for volumes attached afterward, so I check the flag before terminating.
+- Instance store data is lost for good. 
+- The auto-assigned public IP is released, but an *Elastic IP stays allocated and keeps billing* until I release it.
+- Protection made deletion a deliberate two-step act (disable, then terminate).
+- Cleanup checklist after terminating, Elastic IPs, leftover volumes, ENIs, and snapshots or AMIs no longer needed.
+  
+- **Security**
+   Termination is irreversible, so I take a snapshot or AMI first.
